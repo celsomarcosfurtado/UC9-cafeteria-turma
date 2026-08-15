@@ -23,6 +23,7 @@ header {
     display: flex;
     background-color: var(--cor-principal);
     height: 83px;
+    border-bottom: 3px solid var(--cor-secundaria);
 }
 
 .nav-superior {
@@ -44,4 +45,51 @@ header {
 .menu-superior__link {
     text-decoration: none;
     color: var(--cor-branca);
+}
+
+.menu-superior__link:hover {
+    color: var(--cor-secundaria);
+    font-size: 17px;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 335px;
+    background-image: url('../assets/banner.png');
+    /*background-repeat: repeat;*/ 
+    background-size: cover;
+}
+
+.banner__card {
+    background-color: var(--cor-secundaria-transparente);
+    width: 600px;
+    height: 160px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--cor-branca);
+    font-family: var(--fonte-principal);
+}
+
+.banner__card h2 {
+    font-size: 24px;
+}
+
+.banner__card h1 {
+    font-size: 48px;
+}
+
+.teste {
+    background-color: aqua;
+    border-radius: 16px;
+    width: 1000px;
+    height: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -32px;
 }
